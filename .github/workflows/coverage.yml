@@ -39,14 +39,14 @@ jobs:
           ./gradlew clean jacocoRootReport --no-daemon --console=plain
 
       - name: Upload aggregated JaCoCo HTML report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: jacoco-root-html-report
           path: build/reports/jacoco/html/**
           retention-days: 7
 
       - name: Upload aggregated JaCoCo XML report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: jacoco-root-xml
           path: build/reports/jacoco/jacocoRootReport.xml
